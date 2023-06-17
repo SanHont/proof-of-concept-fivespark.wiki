@@ -58,3 +58,21 @@ Ook heb ik een animatie gemaakt zodat het logo draait in plaats van dat die stil
 }
 ````
 
+Om te zorgen dat dit logo verdwijnt na een aantal seconden zodat de content tevoorschijn kan komen heb ik JavaScript gebruikt, dit was voor mij nog wel nieuw maar gelukkig kon ik op een vrij simpele manier er voor zorgen dat dit toch werkte. Ik heb namelijk gezorgd dat er na 3 seconde (wanneer de animatie afgelopen is) op de class van de img een display none wordt gezet zodat die verdwijnt en juist op de class van de content een display block zodat die juist tevoorschijn komt:
+
+```js
+var loader = document.getElementById("loading-state");
+var content = document.getElementsByClassName("contract-area")[0];
+
+window.addEventListener("load", function(){
+    setTimeout(function(){
+        loader.style.display = "none";
+    }, 3000); // 3000 milliseconds = 3 seconds
+});
+
+window.addEventListener("load", function(){
+    setTimeout(function(){
+        content.style.display = "block";
+    }, 3050); // 3000 milliseconds = 3 seconds
+});
+```
