@@ -1,0 +1,5 @@
+## De eerste test
+De eerste test voor deze opdracht kwam eigenlijk kijken bij de loading state, aangezien ik nog niet heel veel had gewerkt met loading states was dit nieuw voor mij. Ik heb een aantal verschillende animaties uitgeprobeerd en ook andere studiegenoten gevraagd wat hun mening was over de verschillende soorten animaties. Uit eindelijk ben ik toch gegaan voor het in en uit vagen van het draaiende logo. Na wat spelen met de timing is het ook goed gelukt om het er soepel uit te laten zien.
+
+## Het testen van de API
+Aan begin was het voor mij niet helemaal duidelijk hoe we de API van FiveSpark nou moesten gebruiken, hiervoor heb ik hulp gevraagd aan Siem die mij dit toen ging uitleggen. Dit hebben we deels via discord gedaan maar ook op school zelf heeft die laten zien hoe het in elkaar zat en hoe ik de data kon gebruiken. Ik vind dat dit ook wel een beetje bij het testen hoort aangezien we samen een aantal dingen hebben geprobeerd om er achter te komen hoe het nou precies in elkaar zat.
