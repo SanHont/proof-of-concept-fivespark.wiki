@@ -1,6 +1,8 @@
 ## Het begin
 Het eerste waar ik mee ben begonnen toen ik ging bouwen was het bedenken van hoe ik de website wou indelen. Ik had het idee dat ik alle content in een soort blok wou hebben in het midden van de website. Hiervoor heb ik dus ook een section aangemaakt waar alles in komt te staan. In deze section heb ik een grid gemaakt voor alle losse onderdelen die er in komen te staan. En in die grid layout gebruik ik weer flex om alles te positioneren.
 
+***
+
 ## De loading state
 Voor de loading state heb ik een aparte div aangemaakt met alleen een image er in:
 ```ejs
@@ -76,3 +78,7 @@ window.addEventListener("load", function(){
     }, 3050); // 3000 milliseconds = 3 seconds
 });
 ```
+
+***
+
+## De content
