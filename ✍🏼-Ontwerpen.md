@@ -12,4 +12,10 @@ Nadat ik deze inspiratie heb opgedaan ben ik gaan nadenken over hoe ik de websit
 <img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/e37582af-9617-495f-b9cf-e67d92ac549c" width="30%">
 
 ## Het definitieve ontwerp
-Mijn definitieve ontwerp is uiteindelijk ook geworden wat ik in de snelle schets op Figma heb gemaakt. Ik heb deze niet uitgewerkt aangezien de design van hierboven al best goed laat zien hoe ik het wil hebben. De tekst en data die er uiteindelijk in komt te staan is nog niet helemaal bekend waardoor ik dus ook lastig dit kon invullen op een ontwerp. Daarom heb ik het zo gelaten en ben ik hier mee verder gegaan als 
+Mijn definitieve ontwerp is uiteindelijk ook geworden wat ik in de snelle schets op Figma heb gemaakt. Ik heb deze niet uitgewerkt aangezien de design van hierboven al best goed laat zien hoe ik het wil hebben. De tekst en data die er uiteindelijk in komt te staan is nog niet helemaal bekend waardoor ik dus ook lastig dit kon invullen op een ontwerp. Daarom heb ik het zo gelaten en ben ik hier mee verder gegaan om te gebruiken als voorbeeld.
+
+## Loading state
+Voor een van de opdrachten tussendoor was het de bedoeling dat ik een paar willekeurige ideeën ging toevoegen aan de website, 1 daarvan was een loading state maken. Hiervoor had ik een idee waarbij ik het logo van fivespark wou laten draaien voordat de rest van de content werd ingeladen. Ik had ook hiervoor weer een schets gemaakt die hier onder links te zien is. Ik heb dit vervolgens geprobeerd te maken in code en dat lukte aardig. Hoe dat er uit zag is hier onder rechts te zien:
+
+<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/11983da4-e915-4f86-9a89-159a22d445fc" width="50%">
+<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/76e98ffb-0c43-46bb-8ca4-52745a26858e" width="30%">
