@@ -14,3 +14,6 @@ Vervolgens moesten we 6 nieuwe schetsen maken van de zero state in de viewport w
 Wat ook bij de opdracht hoorde was het in detail uitwerken van 3 van de 6 schetsen. Ik heb er 3 uitgekozen die ik met wat meer details getekend en vervolgens ook stukjes code er bij geschreven wat bij de opdracht hoorde. Hierdoor kreeg ik voor mijzelf ook gelijk een beter idee hoe ik de website zou moeten opbouwen. Ook heb ik bij de 3e schets nog een tweede fase getekend die tevoorschijn komt wanneer je op een knop klikt op de website. Deze schetsen zijn hier onder te zien:
 
 <img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/61e513d2-f19a-40f3-819e-5b318c9d6335" width="40%">
+
+## Feedback van de opdracht gever
+Ik heb tijdens een tussentijds feedback moment de schetsen gepresenteerd aan de opdrachtgever. Dit deed ik tijdens een meeting via teams, 
