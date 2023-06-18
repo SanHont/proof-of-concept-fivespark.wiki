@@ -7,4 +7,10 @@ Voor het maken van deze zero state moesten we eerst een nette zero state schetse
 Vervolgens moesten we 6 nieuwe schetsen maken van de zero state in de viewport waar we variëren met de grootte, witruimte en positie op het scherm. En deze schetsen moesten we dan bespreken met een klasgenoot door te vragen wat die gene denkt dat je kan doen op deze website. De schetsen zijn hieronder te zien. Ook heb ik aan 1 van mijn klasgenoten via whatsapp gevraagd wat die dacht dat je hier kon doen zodat ik hier ook een screenshot van kon maken. Deze is ook hier onder te zien:
 
 <img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/38936db7-4bb2-4106-b848-728fb4e6dda6" width="40%">
-<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/ec1b1b54-48ec-4941-a9af-2035ee5c3c61" width="40%">
+<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/
+112860052/ec1b1b54-48ec-4941-a9af-2035ee5c3c61" width="40%">
+
+## Drie schetsen uitwerken
+Wat ook bij de opdracht hoorde was het in detail uitwerken van 3 van de 6 schetsen. Ik heb er 3 uitgekozen die ik met wat meer details getekend en vervolgens ook stukjes code er bij geschreven wat bij de opdracht hoorde. Hierdoor kreeg ik voor mijzelf ook gelijk een beter idee hoe ik de website zou moeten opbouwen. Ook heb ik bij de 3e schets nog een tweede fase getekend die tevoorschijn komt wanneer je op een knop klikt op de website. Deze schetsen zijn hier onder te zien:
+
+<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/61e513d2-f19a-40f3-819e-5b318c9d6335" width="40%">
