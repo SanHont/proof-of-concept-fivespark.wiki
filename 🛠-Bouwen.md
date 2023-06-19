@@ -81,6 +81,54 @@ window.addEventListener("load", function(){
 
 ***
 
-## De content
+## De layout
+<img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/a28759fd-473d-4f92-8b4d-d45a22507603" width="30%" align="right">
+Voor de website layout had ik een indeling in gedachten die ik wou gaan gebruiken, ik heb deze eerst gemaakt in een grid layout generator. Ik heb hier bedacht waar ik wat wilde plaatsen en door dit via deze generator te doen kreeg ik een beter idee hoe het er uit zal zien en ook kreeg ik gelijk een code voorbeeld die mij verder kon helpen om hier mee gelijk te kunnen starten. Deze layout zag er als volgt uit:
 
-![image](https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/a28759fd-473d-4f92-8b4d-d45a22507603)
+***
+
+## Wel of niet in het pakket
+Om aan te geven of iets wel of niet in het pakket van de opdracht gever zit heb ik de data uit de api gehaald. Als het er wel in zit dan krijgt het een geel bolletje met een vink er in, mocht het er niet in zitten dan krijgt het een wit bolletje met een kruis er doorheen. Op deze manier kan je goed zien wat er wel en niet in zit. Ik heb met ejs gekeken of het er wel of niet in zit, dat heb ik op deze manier gedaan:
+
+```ejs
+<% if (activity.charged_minutes === 0) { %>
+    <li>✓</li>
+<% } else { %>
+    <li class="not-included">✘</li>
+% } %>
+```
+
+Als het er wel in zit krijgt het dus een li, en als het er niet in zit krijgt het een li met nog een class toegewijd aan deze li.
+In de styling heb ik vorm gegeven hoe deze twee verschillende bolletjes er uit zien. Dit is de code daarvan:
+
+```css
+li {
+    list-style: none;
+    background-color: #ffc200;
+    width: 1.4rem;
+    height: 1.4rem;
+    margin: 0.4rem;
+    display: flex;
+    border-radius: 15rem;
+    justify-content: center;
+    align-items: center;
+    color: #FFF;
+    font-weight: 900;
+    margin-left: 2rem;
+    margin-right: 2rem;
+}
+
+.not-included {
+    background-color: transparent;
+    border: #000000 1px solid;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #000;
+}
+```
+
+***
+
+<img src="" width="40%">
+
