@@ -16,4 +16,4 @@ Wat ook bij de opdracht hoorde was het in detail uitwerken van 3 van de 6 schets
 <img src="https://github.com/SanHont/proof-of-concept-fivespark/assets/112860052/61e513d2-f19a-40f3-819e-5b318c9d6335" width="40%">
 
 ## Feedback van de opdracht gever
-Ik heb tijdens een tussentijds feedback moment de schetsen gepresenteerd aan de opdrachtgever. Dit deed ik tijdens een meeting via teams, 
+Ik heb tijdens een tussentijds feedback moment de schetsen gepresenteerd aan de opdrachtgever. Dit deed ik tijdens een meeting via teams, en er werd gelukkig enthousiast op gereageerd. Daarom ben ik lekker verder aan de slag gegaan met het werken aan de opdracht.
