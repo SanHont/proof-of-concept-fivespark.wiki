@@ -4,4 +4,4 @@ Ik heb een aantal issues gemaakt van verschillende taken die gedaan moeten worde
 
 Deze sprint is het belangrijk om alles te laten zien wat we hebben geleerd, daar komt dus een heleboel bij kijken maar ik ga er vanuit dat dat gaat lukken! We hebben na de briefing nog een debriefing opgestuurd en die is hier te zien:
 
-<img width="400" src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/e337b206-234c-4547-8ab1-2c605ba3ebb4")
+<img src="https://github.com/Marwaxhello/proof-of-concept/assets/112861555/e337b206-234c-4547-8ab1-2c605ba3ebb4" width="400">
