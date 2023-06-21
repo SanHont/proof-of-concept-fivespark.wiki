@@ -1,0 +1,1 @@
+Voor het integreren van de website heb ik weer Adaptable gebruikt. Hiermee kon ik gemakkelijk de website online zetten in tegenstelling tot de vorige keer waarbij het fout ging. De website is nu online te bekijken op https://fivespark.adaptable.app/
